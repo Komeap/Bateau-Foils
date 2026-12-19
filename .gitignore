@@ -1,0 +1,6 @@
+.pio/
+__pycache__/
+*.pyc
+*.elf
+*.bin
+.DS_Store
